@@ -102,16 +102,18 @@ main { margin-left: 260px; padding: 40px; width: calc(100% - 260px); max-width: 
 .weapon-card:hover { background-color: var(--bg-card-hover); transform: translateY(-2px); border-color: var(--text-muted); }
 .weapon-img { width: 100%; height: 90px; background-color: #fff; border-radius: 6px; margin-bottom: 10px; display: flex; align-items: flex-end; justify-content: flex-start; padding: 5px; overflow: hidden; }
 .weapon-img img { max-width: 95%; max-height: 95%; object-fit: contain; transform: scale(3.3); transform-origin: left bottom; }
-.weapon-card h4 { font-size: 13px; font-weight: 700; margin-bottom: 5px; text-align: center; }
+.weapon-card h4 { font-size: 13px; font-weight: 700;  color: #fff; margin-bottom: 5px; text-align: center; }
 .weapon-stat { font-size: 11px; color: var(--text-muted); display: flex; align-items: center; gap: 5px; }
 .rifle-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; margin-bottom: 40px; }
 .rifle-card { background-color: var(--bg-card); border-radius: 12px; border: 1px solid var(--border-color); cursor: pointer; transition: transform 0.2s, border-color 0.2s; display: flex; flex-direction: column; overflow: hidden; }
 .rifle-card:hover { transform: translateY(-4px); border-color: var(--text-muted); }
+.rifle-img.tall-img { height: 140px; }
 .rifle-img { width: 100%; height: 110px; background-color: #fff; display: flex; align-items: flex-end; justify-content: flex-start; padding: 5px; overflow: hidden; border-radius: 12px 12px 0 0; }
 .rifle-img img { max-width: 100%; max-height: 100%; object-fit: contain; object-position: left bottom; transform: scale(1.0); transform-origin: left bottom; }
 .rifle-info { padding: 12px 15px; display: flex; flex-direction: column; gap: 5px; }
 .rifle-info h4 { font-size: 15px; font-weight: 700; color: #fff; margin: 0; text-align: left; }
 .rifle-info .weapon-stat { font-size: 12px; color: var(--text-muted); justify-content: flex-start; }
+
 
 /* --- СЕТКА ДЛЯ ТРАНСПОРТА (АВТОМОБИЛИ) --- */
 .vehicle-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 340px)); justify-content: start; gap: 20px; margin-top: 20px; margin-bottom: 40px; }
@@ -133,7 +135,7 @@ main { margin-left: 260px; padding: 40px; width: calc(100% - 260px); max-width: 
 .modal-text-area { display: flex; gap: 20px; }
 .modal-desc { flex: 1; font-size: 15px; line-height: 1.5; color: #ddd; }
 .modal-desc strong { color: var(--text-main); font-size: 18px; display: block; margin-bottom: 10px; }
-.modal-specs { width: 250px; background-color: rgba(0,0,0,0.2); border-radius: 12px; padding: 20px; border: 1px solid var(--border-color); }
+.modal-specs { width: 280px; background-color: rgba(0,0,0,0.2); border-radius: 12px; padding: 20px; border: 1px solid var(--border-color); }
 .modal-specs h3 { text-align: center; margin-bottom: 15px; font-size: 20px; letter-spacing: 1px; }
 .modal-specs p { font-size: 14px; margin-bottom: 8px; color: #ccc; line-height: 1.8; }
 .modal-specs p strong { color: var(--text-main); }
